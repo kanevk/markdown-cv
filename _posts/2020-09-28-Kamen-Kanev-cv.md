@@ -1,7 +1,7 @@
 ---
 layout: cv
 title: Kamen Kanev
-comment: Default CV
+comment: Software Engineer CV
 ---
 # Kamen Kanev
 Software Engineer and Entrepreneur
