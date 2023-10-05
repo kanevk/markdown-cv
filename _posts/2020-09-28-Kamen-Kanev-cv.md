@@ -15,11 +15,11 @@ Software Entrepreneur
 ## Emphasis
 
 Curious and open-minded individual, passionate about forming mental models for complex problems and
-developing solutions that have a social impact. Focused on discovery phase of software businesses and products, with a technical background. Entrepreneur at heart, with a strong desire to build sustainable businesses and products that matters.
+developing solutions that have a social impact. Focused on discovery phase of software businesses and products. Entrepreneur at heart, with a strong desire to build sustainable businesses that make a difference.
 
 ### Product Philosophy & Methodologies
-Through the years I've been exposed to a variety of product discovery/delivery methodologies and practices. Some of them are:
-Agile, Scrum, User Interviews, User Testing, Continues Delivery
+Over the years, I've explored various product discovery and delivery methodologies and practices. These include:
+**Agile, Scrum, User Interviews, User Testing, Continues Delivery**
 
 ## Professional Experience
 
@@ -28,7 +28,7 @@ Agile, Scrum, User Interviews, User Testing, Continues Delivery
 `January 2023 - Present`
 __[GlassDollar | Scout & Integrate Startup Solutions](https://glassdollar.com){:target="_blank" rel="noopener"}__
 
-As a Product Owner, I work closely with the CEO to define and execute the product vision. In a complicated domain and at a stage of Product-market fit, I'm responsible for the product discovery process and QA of the product delivery. Some of my achievements are:
+As a Product Owner, I work closely with the CEO to define and execute the product vision. In a complicated domain and near Product-market fit, I'm responsible for the product discovery process and quantity of the delivered user experience. Some of my achievements are:
   - Owning the software components of a product with around € 2M ARR
   - Gaining user learnings from clients like: Siemens Energy, LG, Porsche, Telefonica and many more
   - Leading the product discovery process and defining the product roadmap
@@ -60,7 +60,7 @@ that improved our business plan profit predictions with around 20%.
 - Implementing agile practices in a **fully remote team** with a flexible work schedule
 - Developing a quantity management system having up to 95% efficiency for matching client orders to in-stock products
 
-### Team Lead
+### Technical Lead
 
 `June 2019 - March 2020`
 __[Rifiniti, an FM:Systems Company](https://fmsystems.com/acq/rifiniti-is-now-fm-systems/){:target="_blank" rel="noopener"}__
@@ -99,22 +99,17 @@ NodeJS backend services. My noticeable achievements are:
 
 ## Education
 
-`2013-∞`
+`2013-2015(Dropped out)`
 __Faculty of Mathematics and Informatics, Sofia University, Bulgaria__
 
 `2008-2013`
 __School of Mathematics and Nature sciences, Haskovo, Bulgaria__
 
  - Graduated as Mathematician of class 2013
- - Taking 1st place on over 6 regional mathematics olympiads over the years
- - Taking twice 5th place on the **national mathematics competitions**
-
-## Open-source
-  [Google Keep File System Sync](https://github.com/kanevk/gkeep-files-sync){:target="_blank" rel="noopener"}
-| [Dalek - configuration first deletion utility](https://github.com/kanevk/dalek){:target="_blank" rel="noopener"}
+ - Taking 1st place on multiple regional mathematics competitions
 
 
 <!-- ### Footer
 
-Last updated: September 2020 -->
+Last updated: October 2023 -->
 
