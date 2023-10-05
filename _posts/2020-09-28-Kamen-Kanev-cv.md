@@ -124,5 +124,5 @@ I've been working **remotely** for a total of 4 years.
 
 <!-- ### Footer
 
-Last updated: September 2020 -->
+Last updated: October 2023 -->
 
