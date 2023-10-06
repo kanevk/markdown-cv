@@ -39,7 +39,10 @@ As a Product Owner, I work closely with the CEO to define and execute the produc
 `November 2020 - December 2022`
 __[GlassDollar | Scout & Integrate Startup Solutions](https://glassdollar.com){:target="_blank" rel="noopener"}__
 
-At GlassDollar I'm responsible for the technical vision and execution of the product. Started as a solo developer, I've been able to build a team of 6 highly skilled professionals with diverse skills. Some of my achievements are:
+I had the pivotal role of shaping the technical vision and overseeing its successful execution within the product. I began as a sole developer and, over time, have successfully assembled a team of six highly skilled professionals with diverse expertise.
+
+Among my notable achievements are:
+
   - Designing and co-implementing a scalable architecture that led us through a 2 years journey to product-market fit
   - Building a culture of ownership and accountability in fully remote setting
   - Hiring and mentoring a team of six
@@ -50,15 +53,15 @@ At GlassDollar I'm responsible for the technical vision and execution of the pro
 `April 2020 - September 2020`
 __[Bakalin BG](https://bakalin.bg/){:target="_blank" rel="noopener"}__
 
-Bakalin BG have the ambition of making the local specialty stores competitive to the supermarket chains.
+At Bakalin BG, we had the ambition to make the local specialty stores competitive to the supermarket chains.
 While building the service from scratch, I have developed expertise in various areas:
 Product vision, UX, Leadership, Logistics, Legal, Negotiation.
 One of my most noticeable achievements is contributing to a simplistic delivery price calculation rules
 that improved our business plan profit predictions with around 20%.
-- Managing a team of 5 highly skilled professionals
-- Making over 30 user interviews for validating product hypotheses
-- Implementing agile practices in a **fully remote team** with a flexible work schedule
+- Making over 50 user interviews for validating product hypotheses
 - Developing a quantity management system having up to 95% efficiency for matching client orders to in-stock products
+- Implementing agile practices in a **fully remote team** with a flexible work schedule
+- Managing a team of 5 highly skilled professionals
 
 ### Technical Lead
 
