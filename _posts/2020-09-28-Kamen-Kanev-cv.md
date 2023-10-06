@@ -28,7 +28,7 @@ Over the years, I've explored various product discovery and delivery methodologi
 `January 2023 - Present`
 __[GlassDollar | Scout & Integrate Startup Solutions](https://glassdollar.com){:target="_blank" rel="noopener"}__
 
-As a Product Owner, I work closely with the CEO to define and execute the product vision. In a complicated domain and near Product-market fit, I'm responsible for the product discovery process and quantity of the delivered user experience. Some of my achievements are:
+As a Product Owner, I work closely with the CEO to define and execute the product vision. Operating in a complex domain, particularly as we approach Product-Market Fit, my primary responsibilities revolve around driving the product discovery process and ensuring the quality of the delivered user experience. Some of my achievements are:
   - Owning the software components of a product with around € 2M ARR
   - Gaining user learnings from clients like: Siemens Energy, LG, Porsche, Telefonica and many more
   - Leading the product discovery process and defining the product roadmap
