@@ -15,7 +15,7 @@ Software Entrepreneur
 ## Emphasis
 
 Curious and open-minded individual, passionate about forming mental models for complex problems and
-developing solutions that have a social impact. Focused on discovery phase of software businesses and products. Entrepreneur at heart, with a strong desire to build sustainable businesses that make a difference.
+developing solutions that have a social impact. Focused on the discovery phase of software businesses and products. Entrepreneur at heart, with a strong desire to build sustainable businesses that make a difference.
 
 ### Product Philosophy & Methodologies
 Over the years, I've explored various product discovery and delivery methodologies and practices. These include:
