@@ -102,7 +102,7 @@ NodeJS backend services. My noticeable achievements are:
 
 ## Education
 
-`2013-2015(Dropped out)`
+`2013-2016(Dropped out)`
 __Faculty of Mathematics and Informatics, Sofia University, Bulgaria__
 
 `2008-2013`
