@@ -25,7 +25,7 @@ I build small, senior, remote teams that own outcomes, and I set up the process 
 ## Highlights
 
 - **From the early team to leading an 11-person product team** (engineering, QA, design and product) through team leads, fully remote
-- **Architecture that carried the company to product-market fit** and a product that **peaked at €2–3M ARR**, with enterprise clients such as **Siemens Energy, LG, Porsche and Telefónica**
+- **Architecture that carried the company to product-market fit** and a product that **peaked at €2–3M ARR**, with enterprise clients such as **Siemens Energy, Bosch and LG**
 - **Owned OKRs, KPIs, the roadmap and software costs**, and built the delivery process myself: triage, refinement, retrospectives and a definition of done tied to outcomes
 - **Made AI part of the platform early**: semantic search over millions of companies, then LLM pipelines over 1M+ B2B case studies, with clear cost and quality bars
 
@@ -60,7 +60,7 @@ A platform where large corporates find, evaluate and adopt startup solutions. He
 *Business*
   - Worked with the CEO on strategy and the roadmap for a product that **peaked at €2–3M ARR**
   - Scoped **custom features for key enterprise accounts** myself, balancing deal value against platform cost
-  - Learned directly from enterprise clients such as **Siemens Energy, LG, Porsche and Telefónica**
+  - Learned directly from enterprise clients such as **Siemens Energy, Bosch and LG**
   <!-- TODO: add any investor or board work -->
 
 ### Co-founder & CEO

@@ -37,7 +37,7 @@ I work **AI-natively**: I run my own development through coordinated coding agen
 `November 2021 - October 2026`
 __[GlassDollar | Corporate–Startup Collaboration](https://glassdollar.com){:target="_blank" rel="noopener"}__
 
-A platform where large corporates (**Siemens Energy, LG, Porsche, Telefónica**) find and adopt startup solutions. Backed by HTGF and Techstars.
+A platform where large corporates (**Siemens Energy, Bosch and LG**) find and adopt startup solutions. Backed by HTGF and Techstars.
 Head of Engineering 2021–2023, then Head of Product 2024–2026; I stayed hands-on with the data and AI platform throughout.
 
 *AI search*
